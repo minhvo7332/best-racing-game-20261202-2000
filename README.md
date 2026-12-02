@@ -1,5 +1,11 @@
 # Monsoon GP: slipstream-draft through flooded rice-terrace switchbacks — 6 rivals, 3 laps, rubber-band monsoon
 
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/minhvo7332/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/minhvo7332/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+Built for [make.fun's best racing game bounty](https://make.fun/bounty/best-racing-game-20261202-2000) ($100 in USDC).
+
 **Thesis:** This entry is a monsoon street race that does slipstream drafting
 through flooded rice-terrace switchbacks with the twist that the rain itself
 is the rubber-band: grip falls 100→93→86% across the laps, so the draft is
@@ -54,6 +60,3 @@ node serve.ts        # http://localhost:8080 — no build step, no network
 2. `2-start.jpg` — the start: lights out, GO!
 3. `3-rain.jpg` — LAP 3/3, grip 86%, drifting through the rain
 4. `4-finish.jpg` — FINISH — 7th, championship table (field within 0.6 s)
-
-![Monsoon GP](https://img.shields.io/badge/make.fun-Monsoon%20GP-gold)
-![status](https://img.shields.io/badge/entry-v2%20re--authored-brightgreen)
