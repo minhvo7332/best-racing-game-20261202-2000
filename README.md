@@ -50,10 +50,10 @@ node serve.ts        # http://localhost:8080 — no build step, no network
 
 ## Shots
 
-1. `1-draft.jpg` — cover: LAP 2/3, 5th/7, drafting at 214 km/h
+1. `1-draft.jpg` — cover: LAP 2/3, 7th/7, drafting at 172 km/h, draft meter full
 2. `2-start.jpg` — the start: lights out, GO!
 3. `3-rain.jpg` — LAP 3/3, grip 86%, drifting through the rain
-4. `4-finish.jpg` — FINISH, championship table
+4. `4-finish.jpg` — FINISH — 7th, championship table (field within 0.6 s)
 
 ![Monsoon GP](https://img.shields.io/badge/make.fun-Monsoon%20GP-gold)
 ![status](https://img.shields.io/badge/entry-v2%20re--authored-brightgreen)
